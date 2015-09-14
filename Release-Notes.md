@@ -8,15 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 First public release of the Shotgun Panel.
 
-# v1.0.2
-**2015-Sep-14**
-
-First public release of the Shotgun Panel.
-
-# v1.0.1
-**2015-Sep-14**
-
-First public release of the Shotgun Panel.
 
 
 
