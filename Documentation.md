@@ -153,7 +153,7 @@ Actions are little snippets of code that operate on a piece of Shotgun data. Exa
 
 The actual payload of an action is defined in an *action hook*. Once you have defined the action logic, you can then map that action to shotgun objects in the app configuration. These action mappings may for example look like this:
 
-```
+```yaml
 action_mappings:
   PublishedFile:
   - actions: [reference, import]
