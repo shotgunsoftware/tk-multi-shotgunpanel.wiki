@@ -88,7 +88,7 @@ associated with the current user. This includes
 
 ## Configuring the Shotgun Panel
 
-There are two main areas that you can configure extensively in the Shogun Panel: the appearance of text in the UI and the actions you want to associate with data. The sections below outline how to control the configuration for the two systems.
+There are two main areas that you can configure extensively in the Shotgun Panel: The appearance of text in the UI and the actions you want to associate with data. The sections below outline how to control the configuration for the two systems.
 
 
 ### Configuring what is being displayed
@@ -142,7 +142,7 @@ The `get_main_view_definition()` method returns a dictionary with the keys `titl
 The `get_all_fields()` methods returns a list of fields to display for a given entity when this is rendered in the Info tab.
 
 
-### Configurating Actions
+### Configuring Actions
 
 Actions are little snippets of code that operate on a piece of Shotgun data. Examples include:
 
@@ -152,7 +152,7 @@ Actions are little snippets of code that operate on a piece of Shotgun data. Exa
 
 The actual payload of an action is defined in an *action hook*. Once you have defined the action logic, you can then map that action to Shotgun objects in the app configuration. These action mappings may for example look like this:
 
-```
+```yaml
 action_mappings:
   PublishedFile:
   - actions: [reference, import]
