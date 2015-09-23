@@ -39,7 +39,7 @@ Creating or replying to a note is easy with the Shotgun Panel. Simply navigate t
 </center>
 
 The notes, versions, publishes and tasks tabs all work the same way - 
-by displaying data associated with the current item you are seeing. You can double click an item to focus in on that item. Once you have navigated to a *Publish*, you can view the dependencies for that publish. This is useful if you pipeline is tracking dependency information and gives you instant access to how your assets are interconnected.
+by displaying data associated with the current item you are seeing. You can double click an item to focus in on that item. Once you have navigated to a *Publish*, you can view the dependencies for that publish. This is useful if your pipeline is tracking dependency information and gives you instant access to how your assets are interconnected.
 
 
 ## The Info Tab
