@@ -8,6 +8,10 @@ questions about a particular release, don't hesitate to contact our support team
 
 Make Shotgun Panel lists items when the user is in site context.
 
+*Details:*
+
+When the user is in site context, the Shotgun Panel now lists all user's items in the Notes, Versions, Publishes and Tasks tabs.
+
 # v1.2.11
 **2016-Nov-08**
 
