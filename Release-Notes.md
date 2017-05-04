@@ -3,6 +3,25 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2017-May-04**
+
+Support for context switching, new actions and polish
+
+*Details:*
+
+- Adds context switching support as a new feature that can be opted into by enabling a setting.
+- Retina friendly icons
+- Lots of general polish
+- Added default houdini actions
+- Added image plane support to maya
+- Added nuke studio actions
+- Improved formatting and hints
+- improved tab management
+- fixed bug where time stamps were reported incorrectly
+- fixed bug where sometimes the ordering of items would be incorrect
+
+
 # v1.3.3
 **2017-Mar-14**
 
@@ -138,6 +157,8 @@ Updated hooks and configuration to not include rv launch action.
 **2015-Sep-14**
 
 First public release of the Shotgun Panel.
+
+
 
 
 
