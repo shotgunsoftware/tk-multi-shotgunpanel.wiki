@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.4
+**2017-Jul-26**
+
+Publishes associated with versions are now correctly displayed.
+
 # v1.4.3
 **2017-Jun-27**
 
@@ -176,6 +181,8 @@ Updated hooks and configuration to not include rv launch action.
 **2015-Sep-14**
 
 First public release of the Shotgun Panel.
+
+
 
 
 
