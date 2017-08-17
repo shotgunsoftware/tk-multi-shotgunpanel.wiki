@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.6
+**2017-Aug-16**
+
+Minor styling tweaks to address some issues in Houdini 16.
+
 # v1.4.5
 **2017-Aug-10**
 
