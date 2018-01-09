@@ -85,7 +85,7 @@ In the above example, we use the actions `reference`, `import`, `texture_node`, 
 
 When an object is loaded into the Panel, the action configuration above is read in and analyzed. A list of suitable actions for the current object is determined and the `generate_actions()` hook method will be executed. Shotgun data for the given entity will be passed to the hook at this point so that the hook code can determine if the action can be run for this particular Shotgun object. This is a way to allow each hook to run a check prior to being displayed. For example, the `play_in_rv` hook may only be relevant in the case there is media available locally - the action mappings set up in the configuration tells the panel which actions to enable for a given shotgun entity but they may not all be displayed because the `generate_actions()` method may determine that they are not suitable for the given object.
 
-The actions returned from the `generate_actions()` method will be displayed on the actions menu and when a user clicks on it, the `execute_acton()` hook method is called to run the action.
+The actions returned from the `generate_actions()` method will be displayed on the actions menu and when a user clicks on it, the `execute_action()` hook method is called to run the action.
 
 For each application that the panel supports, there is an actions hook which implements suitable actions. For example, with something like Maya, the default hook will implement `reference`, `import` and `texture_node` actions, each carrying out specific Maya commands to bring publishes into the current Maya scene. As with all hooks, it is perfectly possible to override and change these, and it is also possible to create a hook that derives from the built in hook, making it easy to add additional actions to a built-in hook without having to duplicate lots of code.
 
@@ -137,7 +137,7 @@ class MyActions(HookBaseClass):
         :param sg_data: Shotgun data dictionary with all the standard publish fields.
         :param actions: List of action strings which have been defined in the app configuration.
         :param ui_area: String denoting the UI Area (see above).
-        :returns List of dictionaries, each with keys name, params, caption and description
+        :returns List of dictionaries, each with keys name, params, caption, group and description
         """
 
         # get the actions from the base class first
@@ -146,6 +146,7 @@ class MyActions(HookBaseClass):
         if "my_new_action" in actions:
             action_instances.append( {"name": "my_new_action",
                                       "params": None,
+                                      "group": "Pipeline Utils",
                                       "caption": "My New Action",
                                       "description": "My New Action."} )
 
