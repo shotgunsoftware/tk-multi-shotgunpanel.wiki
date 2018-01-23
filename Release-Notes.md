@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.2
+**2017-Jan-22**
+
+Adds fallback logic for determining Nuke frame ranges.
+
+*Details:*
+
+In the event that a template isn't available, the Nuke import actions will now attempt to parse a frame range from the path of the frame sequence on disk. This behavior mimics that of tk-multi-loader2 and helps ensure that the correct frame range is always set in Nuke Read nodes.
+
 # v1.5.1
 **2018-Jan-19**
 
