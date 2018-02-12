@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.3
+**2018-Feb-12**
+
+Fixes an issue with playlist status not working on modern sites.
+
 # v1.5.2
 **2017-Jan-22**
 
@@ -230,6 +235,8 @@ Updated hooks and configuration to not include rv launch action.
 **2015-Sep-14**
 
 First public release of the Shotgun Panel.
+
+
 
 
 
