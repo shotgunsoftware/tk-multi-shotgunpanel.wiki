@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.1
+**2018-May-30**
+
+Fixes a crash bug when script-key auth is used and the no Shotgun user can be determined.
+
+*Details:*
+
+If authenticated using an api script key, if the OS current user doesn't match a user name in Shotgun then we store a None for the context's current user. In that situation, we had both a crash bug on launch, as well as various broken features in the panel. This release fixes the crash bug, and handles all other issues gracefully.
+
 # v1.6.0
 **2018-May-18**
 
