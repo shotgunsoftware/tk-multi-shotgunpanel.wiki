@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.2
+**2018-Jul-31**
+
+We no longer attempt to navigate the panel in no-display mode.
+
+*Details:*
+
+We now verify that the app's engine.has_ui is True before attempting to navigate the panel when changing context. 
+
 # v1.6.1
 **2018-May-30**
 
