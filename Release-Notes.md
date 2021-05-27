@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.2
+**2020-May-27**
+
+Improvements to how the UI is built to allow for more customization, and minor improvement to note thumbnails.
+
+*Details:*
+
+The panel entity tabs are built dynamically at runtime based on tab definitions via a hook. Added new hook `shotgun_filters_hook` that defines the Shotgun filters used to retrieve the data displayed in the panel tabs. Added new hook method that is called on double-clicking an entity.
+
+
 # v1.7.1
 **2020-Mar-16**
 
