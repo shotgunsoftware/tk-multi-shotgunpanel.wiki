@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.8.3
+**2022-Sept-1**
+
+Additional improvements as well as fixed various bugs.
+
+*Details:*
+
+* Replacing call to QtCore.QCoreApplication.processEvent with a call to only repaint the widget to show close message
+* The processEvents call was causing the whole DCC application to quit before the SG panel app had fully shut down, as well as any other apps that were not yet shut down would never have properly closed.
+* Adds a new Sort and Filter menus to the My Tasks tab, and implement filter menus for Notes, Versions and Publishes tabs.
+* Adds tk-framework-qt-widgets v2.10.5 as the required minimum.
+
 # v1.8.2
 **2022-Mar-28**
 
