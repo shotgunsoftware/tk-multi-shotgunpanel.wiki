@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.9.2
 **2024-Dec-6**
 
-* Adds a filter presets feature. Filter presets pre-defined in the configuration can now be toggled on or off in the UI and allow for more complex server-side filtering. 
+* Adds a filter presets feature. Filter presets pre-defined in the configuration can now be toggled on or off in the UI and allow for more complex server-side filtering.
+* Adds the ability to configure which sort fields appear in the Tasks tab sort menu.
 
 
 # v1.9.1
